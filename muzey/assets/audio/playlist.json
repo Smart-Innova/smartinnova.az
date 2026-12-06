@@ -87,6 +87,44 @@
       "year": "first half of 20th c.",
       "license": "Public domain (PD-AZ)",
       "source": "https://commons.wikimedia.org/wiki/File:H%C9%99qiq%C9%99t_Rzayeva_%E2%80%93_Bir_c%C3%BCt_sona.ogg"
+    },
+    {
+      "src": "/assets/audio/xan-shushinski-heyrati.mp3",
+      "title": "Heyratı",
+      "artist": "Xan Şuşinski",
+      "license": "Public domain (PD-AZ-exempt)",
+      "source": "https://commons.wikimedia.org/wiki/File:Heyrati_mugam.ogg",
+      "year": "early 20th c."
+    },
+    {
+      "src": "/assets/audio/xan-shushinski-qarabag-shikestesi.mp3",
+      "title": "Qarabağ şikəstəsi",
+      "artist": "Xan Şuşinski",
+      "license": "Public domain (PD-AZ-exempt)",
+      "source": "https://commons.wikimedia.org/wiki/File:Karabakh_Shikestesi_music.ogg",
+      "year": "early 20th c."
+    },
+    {
+      "src": "/assets/audio/xan-shushinski-shushanin-daglari.mp3",
+      "title": "Şuşanın dağları",
+      "artist": "Xan Şuşinski",
+      "license": "Public domain (PD-AZ-exempt)",
+      "source": "https://commons.wikimedia.org/wiki/File:Xan_Shushinski_Shushanin_Daglari.ogg"
+    },
+    {
+      "src": "/assets/audio/seyid-shushinski-mensuriyye.mp3",
+      "title": "Mənsuriyyə",
+      "artist": "Seyid Şuşinski",
+      "license": "Public domain (PD-AZ)",
+      "source": "https://commons.wikimedia.org/wiki/File:Seyid_%C5%9Eu%C5%9Finski_%E2%80%93_M%C9%99nsuriyy%C9%99.ogg",
+      "year": "1963"
+    },
+    {
+      "src": "/assets/audio/reshid-behbudov-kuchelere-su-sepmishem.mp3",
+      "title": "Küçələrə su səpmişəm",
+      "artist": "Rəşid Behbudov",
+      "license": "Public domain (PD-AZ-exempt)",
+      "source": "https://commons.wikimedia.org/wiki/File:Kuchelere_Su_Sepmishem_by_Rashid_Behbudov.ogg"
     }
   ]
 }
