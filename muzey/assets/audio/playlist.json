@@ -1,3 +1,92 @@
 {
-  "tracks": []
+  "tracks": [
+    {
+      "src": "/assets/audio/ehed-eliyev-segah.mp3",
+      "title": "Segah (qarmon)",
+      "artist": "Əhəd Əliyev",
+      "year": "1930s",
+      "license": "Public domain (PD-old, PD-AZ)",
+      "source": "https://commons.wikimedia.org/wiki/File:%C6%8Fh%C9%99d_%C6%8Fliyev_%E2%80%93_Segah_%28qarmonda%29.ogg"
+    },
+    {
+      "src": "/assets/audio/ehed-eliyev-chahargah.mp3",
+      "title": "Çahargah (saz)",
+      "artist": "Əhəd Əliyev",
+      "year": "1930s",
+      "license": "Public domain (PD-old, PD-AZ)",
+      "source": "https://commons.wikimedia.org/wiki/File:%C6%8Fh%C9%99d_%C6%8Fliyev_%E2%80%93_%C3%87ahargah_%28sazda%29.ogg"
+    },
+    {
+      "src": "/assets/audio/xaric-segah.mp3",
+      "title": "Xaric Segah",
+      "artist": "Bala Melikyan",
+      "year": "c. 1930",
+      "license": "Public domain (PD-Azerbaijan)",
+      "source": "https://commons.wikimedia.org/wiki/File:Xaric_Segah_%28c.1930%29.ogg"
+    },
+    {
+      "src": "/assets/audio/kechechioglu-qarabag-shikestesi.mp3",
+      "title": "Qarabağ şikəstəsi",
+      "artist": "Keçəçioğlu Məhəmməd",
+      "year": "1909",
+      "license": "Public domain (PD-old)",
+      "source": "https://commons.wikimedia.org/wiki/File:Ke%C3%A7%C9%99%C3%A7io%C4%9Flu_M%C9%99h%C9%99mm%C9%99d-Qaraba%C4%9F_%C5%9Eik%C9%99st%C9%99si_%281909%29.ogg"
+    },
+    {
+      "src": "/assets/audio/kechechioglu-segah.mp3",
+      "title": "Segah",
+      "artist": "Keçəçioğlu Məhəmməd",
+      "year": "1909",
+      "license": "Public domain (PD-old)",
+      "source": "https://commons.wikimedia.org/wiki/File:Ke%C3%A7%C9%99%C3%A7io%C4%9Flu_M%C9%99h%C9%99mm%C9%99d-Segah_%281909%29.ogg"
+    },
+    {
+      "src": "/assets/audio/meshedi-memmed-ashiran.mp3",
+      "title": "Aşiran",
+      "artist": "Məşədi Məmməd Fərzəliyev",
+      "year": "1912",
+      "license": "Public domain (PD-AZ)",
+      "source": "https://commons.wikimedia.org/wiki/File:M%C9%99%C5%9F%C9%99di_M%C9%99mm%C9%99d_F%C9%99rz%C9%99liyev_%E2%80%93_A%C5%9Firan.ogg"
+    },
+    {
+      "src": "/assets/audio/cabbar-mirze-huseyn-segahi.mp3",
+      "title": "Mirzə Hüseyn Segahı",
+      "artist": "Cabbar Qaryağdıoğlu",
+      "year": "early 20th c.",
+      "license": "Public domain (PD-old)",
+      "source": "https://commons.wikimedia.org/wiki/File:Cabbar_Qarya%C4%9Fd%C4%B1o%C4%9Flu-Mirz%C9%99_H%C3%BCseyn_Segah%C4%B1.ogg"
+    },
+    {
+      "src": "/assets/audio/cabbar-bayati-qacar.mp3",
+      "title": "Bayatı-Qacar",
+      "artist": "Cabbar Qaryağdıoğlu",
+      "year": "early 20th c.",
+      "license": "Public domain (PD-old)",
+      "source": "https://commons.wikimedia.org/wiki/File:Cabbar_Qarya%C4%9Fd%C4%B1o%C4%9Flu-Bayat%C4%B1-Qacar.ogg"
+    },
+    {
+      "src": "/assets/audio/cabbar-gul-achdi.mp3",
+      "title": "Gül açdı",
+      "artist": "Cabbar Qaryağdıoğlu",
+      "year": "1930s",
+      "license": "Public domain (PD-Azerbaijan)",
+      "source": "https://commons.wikimedia.org/wiki/File:Gul_achdi_by_Jabbar_Garyagdy.ogg"
+    },
+    {
+      "src": "/assets/audio/elesger-abdullayev-mensuriyye.mp3",
+      "title": "Mənsuriyyə",
+      "artist": "Ələsgər Abdullayev",
+      "year": "early 20th c.",
+      "license": "Public domain (PD-old, PD-AZ)",
+      "source": "https://commons.wikimedia.org/wiki/File:%C6%8Fl%C9%99sg%C9%99r_Abdullayev_%E2%80%93_M%C9%99nsuriyy%C9%99.ogg"
+    },
+    {
+      "src": "/assets/audio/heqiqet-rzayeva-bir-cut-sona.mp3",
+      "title": "Bir cüt sona",
+      "artist": "Həqiqət Rzayeva, tar: Qurban Pirimov",
+      "year": "first half of 20th c.",
+      "license": "Public domain (PD-AZ)",
+      "source": "https://commons.wikimedia.org/wiki/File:H%C9%99qiq%C9%99t_Rzayeva_%E2%80%93_Bir_c%C3%BCt_sona.ogg"
+    }
+  ]
 }
