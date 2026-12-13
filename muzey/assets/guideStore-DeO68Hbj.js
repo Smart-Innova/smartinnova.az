@@ -1,0 +1,1 @@
+import{ft as e}from"./r3f-BWv9FbHv.js";var t=`guide:desk`,n=e(e=>({talking:!1,setTalking:t=>e({talking:t})}));export{n,t};
