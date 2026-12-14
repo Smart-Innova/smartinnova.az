@@ -1,0 +1,1 @@
+var e=[];function t(t){return e.find(e=>e.bookId===t)}var n={az:`Kitab üzlükləri`,en:`Book covers`,ru:`Обложки книг`};export{e as n,t as r,n as t};
