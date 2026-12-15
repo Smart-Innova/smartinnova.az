@@ -1,0 +1,1 @@
+function e(e){if(!e.startsWith(`/`)||e.startsWith(`//`))return e;let t=`/Program%20Files/Git/muzey/`.replace(/\/$/,``);return t&&!e.startsWith(`${t}/`)?`${t}${e}`:e}export{e as t};
