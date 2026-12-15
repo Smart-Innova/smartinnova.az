@@ -1,1 +1,0 @@
-import{mt as e}from"./r3f-xfrhWGAc.js";var t=`guide:desk`,n=e(e=>({talking:!1,setTalking:t=>e({talking:t})}));export{n,t};
