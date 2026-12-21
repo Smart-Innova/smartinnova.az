@@ -1,1 +1,0 @@
-import{Nt as e}from"./r3f-Cai8s4_R.js";var t=e(e=>({gesture:`idle`,seq:0,setGesture:t=>e(e=>({gesture:t,seq:e.seq+1}))})),n=e=>t.getState().setGesture(e);export{t as n,n as t};
