@@ -1,0 +1,1 @@
+import{mn as e}from"./r3f-zh3BhQYP.js";var t=e(e=>({gesture:`idle`,seq:0,setGesture:t=>e(e=>({gesture:t,seq:e.seq+1}))})),n=e=>t.getState().setGesture(e);export{t as n,n as t};
