@@ -1,0 +1,1 @@
+var e=null,t=t=>{e=t},n=()=>e;function r(t,n,r,i){let a=t.getRenderTarget();t.setRenderTarget(e);try{return t.compileAsync(n,r,i)}finally{t.setRenderTarget(a)}}var i=0;function a(e){i++;let t=()=>void setTimeout(()=>i--,60);return e.then(t,t),e}var o=()=>i>0;export{a,o as i,n,t as r,r as t};
